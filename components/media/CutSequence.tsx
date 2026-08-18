@@ -54,7 +54,7 @@ function CutSequenceInner({
       {orderedCuts.map((cut, index) => {
         const cutId = `${idPrefix}${cut.id}`;
         return (
-        <article key={cutId} className="cut-sequence__cut" data-cut-index={index}>
+        <article key={cutId} className="cut-sequence__cut" data-cut-index={index} data-ratio={cut.ratio}>
           {cut.label ? <p className="cut-sequence__label">{cut.label}</p> : null}
           {cut.media.preview && !prefersReducedMotion ? (
             <VideoPlayer

@@ -1,0 +1,37 @@
+.work-index__header {
+  display: grid;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.work-index__title {
+  margin: 0;
+  font-size: clamp(1.125rem, 2vw, 1.375rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.work-index__note {
+  margin: 0;
+}
+
+.work-index__list {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.work-index__media-link {
+  display: block;
+}
+
+.work-index__media-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+@media (min-width: 768px) {
+  .work-index__list {
+    gap: var(--space-7);
+  }
+}

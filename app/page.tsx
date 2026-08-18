@@ -1,8 +1,17 @@
-export default function Home() {
+import { HomeCta } from "@/components/home/HomeCta";
+import { HomeCuts } from "@/components/home/HomeCuts";
+import { HomeEncargosBridge } from "@/components/home/HomeEncargosBridge";
+import { HomeTagline } from "@/components/home/HomeTagline";
+import { WorkIndex } from "@/components/home/WorkIndex";
+
+export default function HomePage() {
   return (
-    <main>
-      <h1>24SHOOTS</h1>
-      <p>Next.js app ready.</p>
-    </main>
+    <>
+      <HomeCuts />
+      <HomeTagline />
+      <WorkIndex />
+      <HomeEncargosBridge />
+      <HomeCta />
+    </>
   );
 }

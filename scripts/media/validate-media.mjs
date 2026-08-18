@@ -135,6 +135,10 @@ async function main() {
   const warnings = [];
 
   for (const tracked of getGitTrackedFiles()) {
+    if (tracked.endsWith(".gitkeep")) {
+      continue;
+    }
+
     if (MASTER_PATTERNS.some((pattern) => pattern.test(tracked))) {
       errors.push(`Tracked master/original file must not be in Git: ${tracked}`);
     }
