@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import "@/components/media/media.css";
 
 export const metadata: Metadata = {
   title: "24SHOOTS",

@@ -5,7 +5,12 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "media:process": "node scripts/media/process-work.mjs",
+    "media:process:video": "node scripts/media/process-video.mjs",
+    "media:process:photo": "node scripts/media/process-photo.mjs",
+    "media:validate": "node scripts/media/validate-media.mjs",
+    "prebuild": "npm run media:validate"
   },
   "dependencies": {
     "next": "^15.5.0",
@@ -16,6 +21,7 @@
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "sharp": "^0.34.3",
     "typescript": "^5.8.0"
   }
 }

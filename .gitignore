@@ -22,3 +22,15 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# media pipeline — originals and temp (never commit)
+/media/masters/**
+!/media/masters/.gitkeep
+/media/ingest/**
+!/media/ingest/.gitkeep
+/media/.tmp/
+/media/manifest/
+
+# full web videos — local dev only; production uses R2
+/public/media/videos/**/*.mp4
+!/public/media/videos/.gitkeep

@@ -1,0 +1,2 @@
+# Full web videos are generated locally for development but must not be committed.
+# Production full videos will live on Cloudflare R2 (free tier, configured later).
