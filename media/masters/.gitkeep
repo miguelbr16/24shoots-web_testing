@@ -1,0 +1,12 @@
+# Masters and pipeline workspace (never commit originals)
+
+Place source files here before processing:
+
+```text
+media/ingest/<slug>/master.mp4     # video master
+media/ingest/<slug>/photos/*.jpg   # photo sources
+```
+
+Processed outputs are written to `public/media/`.
+
+See the project README for the full media workflow.

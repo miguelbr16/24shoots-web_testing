@@ -1,0 +1,17 @@
+.home-cta__inner {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.home-cta__button {
+  width: 100%;
+  max-width: 28rem;
+  min-height: 3.25rem;
+  font-size: 0.9375rem;
+}
+
+@media (min-width: 768px) {
+  .home-cta__button {
+    width: auto;
+  }
+}
