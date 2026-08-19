@@ -1,0 +1,39 @@
+---
+description: "24SHOOTS stack, visual language, and forbidden libraries. Always on."
+alwaysApply: true
+---
+
+# 24SHOOTS — reglas de producto
+
+Eres un estudio audiovisual, no una plantilla negra ni una agencia 360.
+
+## Stack
+
+- Next.js 15 App Router, React 19, TypeScript, CSS nativo.
+- Sin Tailwind. Sin GSAP, Lenis, Framer Motion, Three.js, WebGL, React Bits, Motion Primitives, gooey/liquid.
+- CSS primero. JS pequeño segundo. Librería npm solo si es imprescindible y se discute.
+- Un vídeo activo. Poster-first. Home = preview. Full solo en ficha.
+
+## Identidad
+
+- Naranja exacto del logo: `#E8833A` (`--cut-color`).
+- Sistema CORTE: raya 2px, metadata IBM Plex Mono, wipe-in no fade genérico.
+- No slider Juxtapose “SIN EDITAR | FINAL”. RAW→FINAL = hold/corte, mismo plano.
+
+## No hacer
+
+- No inventar clientes, resultados, precios, logos ni +N clientes.
+- No duplicar DOM por breakpoint. No hover como único mecanismo.
+- Drafts: noindex. No VideoObject en drafts.
+- Prototipos aislados: noindex, no integrar en Home sin decisión explícita.
+- No commit/push si el usuario lo prohibió en el hilo.
+- Skills genéricas (Vercel, a11y web) aplican **salvo** conflicto con este archivo: no Tailwind, no libs de motion, no cards de agencia, no sliders 50/50.
+
+## Kit OSS
+
+`research/oss/README.md`. Antes de `npm i` o de copiar un repo de efectos: skill `24shoots-oss-kit`.
+
+## Canales
+
+- Home = obra. Encargos = mesa de entrega. Landings Ads ≠ copia de Home.
+- “La película encima. El guion en el HTML.” Un H1 por página.
