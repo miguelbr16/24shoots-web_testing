@@ -10,6 +10,8 @@
     "media:process:video": "node scripts/media/process-video.mjs",
     "media:process:photo": "node scripts/media/process-photo.mjs",
     "media:validate": "node scripts/media/validate-media.mjs",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
     "prebuild": "npm run media:validate"
   },
   "dependencies": {
@@ -18,9 +20,13 @@
     "react-dom": "^19.1.0"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3.3.6",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.23",
+    "schema-dts": "^2.0.0",
     "sharp": "^0.34.3",
     "typescript": "^5.8.0"
   }

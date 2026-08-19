@@ -34,3 +34,6 @@ yarn-error.log*
 # full web videos — local dev only; production uses R2
 /public/media/videos/**/*.mp4
 !/public/media/videos/.gitkeep
+
+# OSS research clones (reference only, not app deps)
+/research/oss/vendor/**
